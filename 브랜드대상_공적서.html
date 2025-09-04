@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2025 브랜드대상 공적서 - ㈜그이름 | 정준호양심기름</title>
+  <style>
+    :root {
+      --text: #222;
+      --muted: #666;
+      --line: #e5e7eb;
+      --primary: #f0b429;
+      --bg: #ffffff;
+      --accent: #fffbea;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans KR", "Malgun Gothic", Apple SD Gothic Neo, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: #fffdf5;
+      line-height: 1.6;
+    }
+    .container {
+      width: 100%;
+      max-width: 1024px;
+      margin: 24px auto 48px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+    }
+    .page {
+      padding: 40px 48px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .title {
+      margin: 0 0 8px 0;
+      font-size: 28px;
+      letter-spacing: -0.3px;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .divider {
+      border: 0;
+      height: 1px;
+      background: var(--line);
+      margin: 24px 0;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 28px 0 12px;
+      padding-left: 10px;
+      border-left: 4px solid var(--primary);
+    }
+    h3 {
+      font-size: 16px;
+      margin: 20px 0 8px;
+      color: #111;
+    }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0 12px 20px; }
+
+    /* Tables */
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+    .form-table th, .form-table td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      vertical-align: top;
+      font-size: 14px;
+    }
+    .form-table th { width: 160px; background: #fffaf0; text-align: left; color: #333; }
+    .grid-table th, .grid-table td { border: 1px solid var(--line); padding: 10px 12px; font-size: 14px; }
+    .grid-table thead th { background: #fffaf0; }
+
+    /* Fields */
+    .field, .box-field, input[type="text"], input[type="date"] {
+      display: block;
+      width: 100%;
+      font: inherit;
+      color: #111;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 8px 10px;
+    }
+    .field[contenteditable="true"]:empty:before,
+    .box-field[contenteditable="true"]:empty:before {
+      content: attr(data-placeholder);
+      color: #9aa0a6;
+    }
+    .line-field {
+      display: inline-block;
+      min-width: 160px;
+      border-bottom: 1px dashed var(--line);
+      padding: 2px 0;
+    }
+    .muted { color: var(--muted); }
+
+    /* Signature */
+    .signature {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .sign-box {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 12px;
+      min-height: 120px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .sign-title { font-weight: 600; margin-bottom: 6px; }
+    .stamp-placeholder {
+      border: 1px dashed var(--line);
+      border-radius: 4px;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 13px;
+      background: #fffdfa;
+    }
+
+    /* Section cards */
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      padding: 16px 16px 4px;
+      margin: 16px 0;
+    }
+    .card h3 { margin-top: 0; }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      color: #8d2b0b;
+      background: var(--accent);
+      border: 1px solid #fce588;
+      border-radius: 999px;
+      padding: 2px 8px;
+      margin-right: 6px;
+    }
+
+    /* Images */
+    .img-placeholder {
+      border: 1px dashed var(--line);
+      border-radius: 6px;
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      background: #fffdfa;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+    .img-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .figure-caption {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    /* Print */
+    @media print {
+      body { background: #fff; }
+      .container { box-shadow: none; border: none; }
+      .page { padding: 20mm 15mm; }
+      .divider { margin: 12px 0; }
+      a[href]:after { content: ""; }
+      .no-print { display: none !important; }
+      .page-break { page-break-before: always; }
+    }
+
+    .doc { font-size: 15.5px; line-height: 1.9; }
+    .doc h2 { margin: 32px 0 12px; padding-left: 10px; border-left: 4px solid var(--primary); font-weight: 700; }
+    .doc h3 { margin: 22px 0 8px; font-size: 17px; font-weight: 600; color: #111; }
+    .doc p { margin: 10px 0; }
+    .doc ul { margin: 8px 0 12px 24px; }
+    .doc li { margin: 4px 0; }
+
+    @media print {
+      @page { size: A4; margin: 14mm 14mm 16mm; }
+      .page { padding: 0; }
+      .doc { font-size: 11.5pt; line-height: 1.7; }
+      .doc h2, .doc h3 { break-after: avoid; break-inside: avoid; page-break-after: avoid; }
+      .doc ul, .doc p { break-inside: avoid; }
+    }
+  </style>
+  <!-- Optional webfont preload could be added if hosted; using system fonts here for portability. -->
+  <meta name="description" content="2025 브랜드대상 공적서 - ㈜그이름 정준호양심기름 공식 문서 양식" />
+</head>
+<body>
+  <div class="container">
+    <div class="page">
+      <div class="doc">
+        <h2>【신청브랜드 소개 및 추진성과 요약】</h2>
+        <img src="img/참기름 온도별 3종.png" alt="참기름 온도별 3종 제품 이미지" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" />
+        <div class="figure-caption">온도별 로스팅 3종 라인업</div>
+        <h3>1. 전통의 깊이를 확장하는 혁신</h3>
+        <p>㈜그이름의 '정준호양심기름'은 전통 누름 압착 방식의 고유한 맛과 향을 현대 기술과 접목하여, 다양한 요리에 최적화된 참기름을 개발하였습니다.</p>
+        <ul>
+          <li>온도별 로스팅(138℃·167℃·178℃)</li>
+          <li>138℃: 은은하고 담백한 풍미, 샐러드·채소 요리에 적합</li>
+          <li>167℃: 전통적 고소함, 한식 전반에 범용</li>
+          <li>178℃: 강렬하고 진한 향, 육류·구이·소스에 활용</li>
+        </ul>
+        <div class="img-grid">
+          <div><img src="img/참기름 138.png" alt="참기름 138℃" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">138℃ 은은·담백</div></div>
+          <div><img src="img/참기름167.png" alt="참기름 167℃" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">167℃ 전통적 고소함</div></div>
+          <div><img src="img/참기름178.png" alt="참기름 178℃" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">178℃ 강렬·진한 향</div></div>
+        </div>
+        <p>이러한 제품군은 참기름의 활용 범위를 한식 조미유에서 글로벌 플레이버 오일로 확장하며, 소비자의 선택권을 넓히고 프리미엄 이미지를 강화하였습니다.</p>
+        <div class="img-grid">
+          <div><div class="img-placeholder">샐러드·채소 요리에 참기름 138℃ 적용 컷</div><div class="figure-caption">138℃ 적용 요리 예시</div></div>
+          <div><div class="img-placeholder">한식 전반(국·반찬)에 참기름 167℃ 활용 컷</div><div class="figure-caption">167℃ 적용 요리 예시</div></div>
+          <div><div class="img-placeholder">육류·구이·소스에 참기름 178℃ 활용 컷</div><div class="figure-caption">178℃ 적용 요리 예시</div></div>
+        </div>
+        <h3>2. 신뢰와 지속가능성을 담은 양심깨박</h3>
+        <p>착유 과정에서 얻어지는 참깨박을 '양심깨박'이라는 이름으로 완제품에 동봉하여 제공함으로써, 원재료의 세척 상태, 로스팅 정도, 착유 방식 등 제조 과정을 소비자가 직접 확인할 수 있도록 하였습니다.</p>
+        <p>이는 국내 최초의 시도로, 제품 품질에 대한 투명성과 신뢰성을 동시에 확보하였습니다.</p>
+        <p>양심깨박은 부산물이 아닌 새로운 식재료로서, 샐러드·죽·볶음밥·소스·쿠키 등 다양한 요리에 활용 가능하며, 반려동물 보조식품이나 화분 비료로도 재사용됩니다. 이를 통해 자원 순환과 환경적 지속가능성을 실현하였습니다.</p>
+        <p>소비자 설문 결과, 참깨박 제공 필요성에 95.8%, 공정 공개에 100%가 긍정적으로 응답하였습니다.</p>
+        <div class="img-grid">
+          <div><div class="img-placeholder">소비자 설문 결과 인포그래픽(긍정 응답률 시각화)</div><div class="figure-caption">소비자 설문 결과 요약</div></div>
+          <div><div class="img-placeholder">양심깨박 전·후 비교 컷(세척/로스팅/착유 상태)</div><div class="figure-caption">제조 과정 가시화 예시</div></div>
+        </div>
+        <div class="img-grid">
+          <div class="img-placeholder">양심깨박 동봉 패키지 사진</div>
+          <div><img src="img/양심참깨박 레시피.png" alt="양심깨박 레시피 및 활용 예시" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">양심깨박 레시피 활용 예시</div></div>
+        </div>
+        <h3>3. 추진성과 요약</h3>
+        <p>㈜그이름은 국내외 식품 안전 및 품질 인증 체계를 선제적으로 확보하여 HACCP, FSSC22000, FDA, VEGAN 등 다수의 권위 있는 인증을 취득함으로써 글로벌 수준의 안전성과 신뢰성을 입증하였습니다.</p>
+        <p>또한 시장 세분화 전략을 통해 고급 외식 시장과 대중 소비 시장을 동시에 공략하여, 미슐랭 레스토랑의 비법 재료로 채택되는 한편, 특급 호텔 납품과 홈쇼핑 방송을 통해 폭넓은 소비자층에 도달하였습니다.</p>
+        <p>특히 홈쇼핑 누적 방송 170회 이상이라는 기록은 전통 참기름이 가진 '한계'를 넘어, 대중성과 프리미엄성을 동시에 확보한 대표적 성과로 평가받고 있습니다.</p>
+        <p>더불어, 당사는 '투명한 공정' 철학과 ESG 가치 실현을 일관되게 추진하여, 원재료 세척·로스팅·착유 전 과정을 공개하고 부산물을 100% 재활용하는 지속가능한 생산 체계를 구축함으로써 소비자와 시장으로부터 높은 신뢰를 얻었습니다.</p>
+        <p>이를 통해 ㈜그이름은 단순한 전통 식품 제조기업을 넘어, 전통성과 혁신성을 동시에 구현한 한국 전통 식품의 발전 모델로 자리매김하고 있습니다.</p>
+
+        <h2>공적서【①신청 기관 및 브랜드경영 개요】</h2>
+        <p>♣ 귀 기관에 대한 개괄적인 소개를 작성하여 주시기 바랍니다.</p>
+        <h3>1. 기관 소개</h3>
+        <p>㈜그이름은 2004년 '우진웰빙식품'으로 출발하여 전통 방식의 참기름·들기름 제조를 이어왔으며, 2014년 법인 전환을 기점으로 프리미엄 오일 브랜드 <strong>'정준호양심기름'</strong>을 공식 론칭하였습니다.</p>
+        <p>당사는 "투명한 공정과 정직한 원료로 신뢰를 만든다"는 흔들림 없는 경영철학을 실천하기 위해, 원료의 세척·로스팅·착유 전 과정을 소비자에게 공개하여 식품 제조의 투명성을 제도화하였습니다. 더 나아가 착유 후 발생하는 참깨박을 단순 부산물이 아닌 <strong>'양심깨박'</strong>이라는 새로운 식재료로 전환, 전량 제품화함으로써 폐기물 제로화와 자원 순환을 동시에 실현하였습니다.</p>
+        <p>이러한 도전은 단순한 제품 생산을 넘어, 지속가능한 식문화의 새로운 표준을 제시하는 혁신적 사례로 평가받고 있으며, '정직한 한 방울의 기름이 곧 신뢰'라는 브랜드 철학을 국내외 시장에 깊이 각인시키고 있습니다.</p>
+        <h3>2. 연혁</h3>
+        <ul>
+          <li>2004 우진웰빙식품 설립, 전통 참기름·들기름 제조 및 지역 유통 시작</li>
+          <li>2008 국내 식품박람회 참가, 전국 유통망 확장</li>
+          <li>2010 우진웰빙식품 참기름·들기름 제품 라인업 강화</li>
+          <li>2014. 12  ㈜그이름 법인 전환, 프리미엄 오일 브랜드 개발 착수</li>
+          <li>2015~2017  ‘양심참기름' 브랜드 기획 및 시제품 출시, 전국 대리점 확대</li>
+          <li>2018  HACCP 인증 취득, '양심참기름' 공식 론칭</li>
+          <li>2020  '양심깨박' 제품화, 국내 최초 '원재료 동봉형' 참기름 출시</li>
+          <li>2021  FSSC22000, VEGAN 인증 취득</li>
+          <li>2022  산업통상자원부 장관상 수상, 미슐랭 레스토랑 납품 개시</li>
+          <li>2023  FDA 인증 취득, 누적 홈쇼핑 방송 150회 돌파</li>
+          <li>2024  누적 홈쇼핑 방송 170회 돌파, 국내외 고급 식문화 채널 확대</li>
+          <li>2025  군부대 식재료 공급 개시</li>
+        </ul>
+        <div class="img-grid">
+          <div><div class="img-placeholder">주요 연혁 타임라인 인포그래픽</div><div class="figure-caption">2004~2025 연혁 한눈에 보기</div></div>
+          <div><div class="img-placeholder">수상·인증 마일스톤 배지 모음</div><div class="figure-caption">주요 성과 배지화</div></div>
+        </div>
+        <h3>3. 주요 사업</h3>
+        <p>가. 프리미엄 전통 참기름·들기름 제조</p>
+        <ul>
+          <li>전통 누름 압착 방식 + 온도별 로스팅 기술(138℃, 167℃, 178℃) 적용</li>
+          <li>한식뿐 아니라 글로벌 요리에 적용 가능한 플레이버 오일 개발</li>
+        </ul>
+        <p>나. 양심깨박 생산 및 활용</p>
+        <ul>
+          <li>참기름 착유 후 부산물(참깨박)을 식품·반려동물·원예용으로 제품화</li>
+          <li>'원재료 동봉형' 참기름을 통한 제조공정 투명성 구현</li>
+        </ul>
+        <p>다. 국내외 유통 및 채널 확장</p>
+        <ul>
+          <li>홈쇼핑, 특급 호텔, 미슐랭 레스토랑, 온라인몰, 해외 수출</li>
+        </ul>
+        <p>라. 지속가능·ESG 경영</p>
+        <ul>
+          <li>부산물 100% 재활용: 참기름 착유 후 발생하는 참깨박을 전량 제품화하여 폐기물 제로화, 식품·반려동물 보조식품·비료 등으로 순환 활용</li>
+          <li>에너지 절감: 로스팅 온도 표준화(138℃·167℃·178℃)로 불필요한 가열 방지, 전통 압착 방식으로 화학 용매 미사용·탄소 배출 절감</li>
+          <li>자원 절약: 고효율 세척 장비로 물 사용량 감소, 세척수 재활용</li>
+          <li>친환경 제조: 무첨가·무화학 처리로 폐수·폐기물 오염 최소화</li>
+        </ul>
+        <div class="img-grid">
+          <div><div class="img-placeholder">전통 누름 압착 제조 공정 현장 사진</div><div class="figure-caption">제조 공정</div></div>
+          <div><div class="img-placeholder">양심깨박 제품 라인업(식품·반려동물·원예용)</div><div class="figure-caption">양심깨박 제품군</div></div>
+          <div><div class="img-placeholder">유통 채널 콜라주(홈쇼핑·호텔·레스토랑·해외)</div><div class="figure-caption">채널 다변화</div></div>
+          <div><div class="img-placeholder">ESG 활동 현장(재활용·에너지 절감)</div><div class="figure-caption">ESG 경영 실천</div></div>
+        </div>
+
+        <h2>공적서【②신청 브랜드경영 현황】</h2>
+        <p>♣ 신청 브랜드경영 현황에 대하여 본 시상의 심사항목(공고문 6페이지 참고)에 맞추어 기재하시기 바랍니다.</p>
+        <p>♣ 자유형식(한글, 파워포인트 모두 가능)으로 귀사의 현황에 맞게 구체적으로 서술해 주시기 바랍니다.</p>
+        <h3>1. 브랜드경영 정책</h3>
+        <h3>1-1. 브랜드경영 비전과 전략</h3>
+        <p>㈜그이름은 "투명한 공정과 정직한 원료로 신뢰를 만든다"는 경영철학을 핵심 비전으로 삼아, 전통 참기름 제조의 진정성을 지켜내면서도 현대 기술과 지속가능성을 접목하여 프리미엄 오일 시장을 선도하고 있습니다.</p>
+        <p>우리는 전통의 현대화를 통해, 수백 년 이어온 누름 압착 방식을 고수하되 로스팅 온도를 138℃, 167℃, 178℃로 세분화하여 요리별로 최적화된 맞춤형 풍미를 구현하였습니다. 이를 통해 전통적 고소함을 계승하면서도 글로벌 미식 트렌드에 부응하는 새로운 참기름의 스펙트럼을 제시합니다.</p>
+        <p>또한 지속가능 경영을 실천하여, 착유 과정에서 발생하는 참깨박을 100% 재활용하고 무첨가·무화학 원칙을 준수하며, 에너지 절감형 공정을 도입함으로써 ESG 가치를 생산 현장에서 구현하고 있습니다.</p>
+        <p>더불어 글로벌 시장 확장을 목표로, HACCP, FSSC22000, FDA, VEGAN 등 국제적으로 권위 있는 인증을 선제적으로 확보하여 세계 각국의 까다로운 식품 안전 기준을 충족하고, 수출 기반을 안정적으로 강화하고 있습니다.</p>
+        <p>마지막으로, 채널 다변화 전략을 통해 홈쇼핑, 특급 호텔, 미슐랭 레스토랑, 군부대 납품에 이르기까지 다양한 유통망을 구축하여, 전통 식품의 프리미엄화를 실현하는 동시에 대중성과 전문성을 아우르는 입지를 확고히 하고 있습니다.</p>
+        <div class="img-grid">
+          <div><div class="img-placeholder">브랜드 비전 다이어그램(투명성·품질·지속가능성)</div><div class="figure-caption">브랜드 비전</div></div>
+          <div><div class="img-placeholder">ESG–제품–시장 연계도</div><div class="figure-caption">전략 아키텍처</div></div>
+        </div>
+        <h3>1-2. 명확한 브랜드 아이덴티티 유지 전략</h3>
+        <p>정준호양심기름은 브랜드명에 '양심'을 전면에 내세움으로써, 소비자가 제품을 접하는 순간부터 투명성과 신뢰의 가치를 직관적으로 인식할 수 있도록 설계되었습니다.</p>
+        <h4>원재료 동봉형 참기름</h4>
+        <p>국내 최초로 참깨박(양심깨박)을 완제품에 함께 제공하여, 세척 상태·로스팅 강도·착유 방식 등 제조 전 과정을 소비자가 직접 눈으로 확인할 수 있게 하였습니다. 이는 단순한 제품 구성 요소를 넘어, 제조공정의 투명성을 실물로 증명하는 혁신적 장치로 자리 잡았습니다.</p>
+        <h4>일관된 디자인·메시지</h4>
+        <p>제품 라벨과 포장, 오프라인 홍보물, 디지털 콘텐츠까지 전 유통 접점에 '투명한 공정' 스토리를 일관되게 반영하고 있습니다. 이를 통해 소비자는 구매 채널과 관계없이 동일한 브랜드 경험과 신뢰감을 얻게 되며, 브랜드 정체성이 흔들림 없이 유지됩니다.</p>
+        <h4>유(Only U) 심볼 로고</h4>
+        <p>로고 중앙의 'U'는 Only You와 '양심의 유'를 동시에 상징하여, 고객 개개인에게 진심을 담는 브랜드 철학을 시각화합니다. 또한 로고의 유려한 곡선은 참깨·들깨가 자라는 곡선을 형상화한 것으로, 원료에서 소비자 식탁까지 이어지는 자연–사람–제품의 선순환을 표현합니다. 이 심볼은 제품 패키지와 마케팅, 전시, 해외 진출까지 전 유통 채널에 일관되게 적용되어 글로벌 브랜드 통일성을 확보하고 있습니다.</p>
+        <h4>스토리텔링 마케팅</h4>
+        <p>브랜드는 단순히 제품을 소개하는 수준을 넘어, 전통·혁신·지속가능성의 가치를 결합한 브랜드 서사를 다양한 콘텐츠로 발신합니다. 영상·전시·홈쇼핑·소셜미디어 등 다채로운 채널을 통해 소비자가 브랜드 가치를 시각적으로 확인하고, 감성적으로 공감하며, 실제 경험으로 체득할 수 있도록 설계된 마케팅 전략을 전개하고 있습니다.</p>
+        <div class="img-grid">
+          <div><img src="img/온리유블랙.png" alt="유(Only U) 심볼 - 블랙" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">유(Only U) 심볼 - 블랙</div></div>
+          <div class="img-placeholder">원재료 동봉형 언패킹 컷</div>
+        </div>
+        <div class="img-grid">
+          <div><img src="img/온리유화이트.png" alt="유(Only U) 심볼 - 화이트" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px; background:#000;" /><div class="figure-caption">유(Only U) 심볼 - 화이트</div></div>
+        </div>
+        <div class="img-placeholder">패키지·매대 적용 사례(실물 진열 컷)</div>
+        <div class="figure-caption">유(Only U) 심볼 적용 예시</div>
+        <h3>1-3. CEO/단체장의 브랜드경영 의지</h3>
+        <p>대표이사는 제품 개발·품질 관리·마케팅 전 과정에 직접 참여하며, 브랜드 철학을 소비자와 시장에 가장 설득력 있게 전달하는 역할을 수행하고 있습니다.</p>
+        <h4>직접 소비자와 만나는 프레젠테이션</h4>
+        <p>홈쇼핑 방송에 직접 출연하는 등 제품의 제조 철학과 차별성을 직접 설명하며 누적 170회 이상 방송을 성공적으로 이끌었습니다. 또한 미국·일본·독일 등 해외 식품박람회에서도 프레젠터로 참여해, 글로벌 바이어와 셰프를 대상으로 '투명한 공정'과 '양심깨박'이라는 혁신 개념을 알리며 해외 판로 개척에 기여하였습니다.</p>
+        <h4>R&amp;D 및 제품 기획 총괄</h4>
+        <p>대표이사는 매주 R&amp;D 회의를 직접 주관하며, 로스팅 온도(138℃·167℃·178℃) 세분화와 벤조피렌 저감 로스팅 특허 등 핵심 기술 개발에 관여했습니다. 또한 패키지 디자인·라벨 카피·홈쇼핑용 인서트 영상 기획에까지 참여하여, 브랜드 철학과 제품 메시지가 일관되게 전달되도록 관리하고 있습니다.</p>
+        <h4>ESG 경영과 지역사회 기여</h4>
+        <p>참깨박을 100% 제품화하여 폐기물 제로화를 실현한 ESG 사례는 업계 최초이며, 성남시·경기도 주관 식품 연구개발·분석 사업에 꾸준히 참여해 지역 기업으로서 책임을 다하고 있습니다. 또한 아동복지센터, 복지관, 소외 계층을 위한 제품 기부 및 후원 활동을 이어가며 <strong>'양심 있는 식품이 일상이 되는 사회'</strong>라는 브랜드 비전을 실천하고 있습니다.</p>
+        <p>이를 통해 대표이사는 단순한 경영자가 아니라, 제품 철학을 직접 증명하는 브랜드의 최고 전도사로서 신뢰와 성과를 동시에 이끌어 내고 있습니다.</p>
+        <h3>1-4. 브랜드가치 향상을 위한 조직문화</h3>
+        <h4>전사 교육 체계</h4>
+        <p>㈜그이름은 매년 상·하반기 연 2회 이상 전사 교육을 정례화하여, 전 직원이 제품 공정과 품질 관리 기준, 브랜드 철학을 정확히 이해하고 실천할 수 있도록 하고 있습니다. 특히 HACCP·FSSC22000 인증 기준을 기반으로 한 위생·안전 교육을 병행함으로써, 국제 표준에 부합하는 내부 역량 강화를 실현하고 있습니다.</p>
+        <h4>ESG 인식 공유</h4>
+        <p>사내 워크숍을 통해 참깨박 전량 재활용(양심깨박), 세척수 절감 및 재활용, 무첨가·무화학 생산 원칙 등 ESG 경영 사례를 전 직원과 공유합니다. 이를 통해 직원들이 단순히 제조 인력에 머무르지 않고, 지속가능성과 사회적 책임을 함께 고민하는 구성원으로 성장할 수 있도록 합니다.</p>
+        <h4>성과 공유 문화</h4>
+        <p>홈쇼핑 누적 방송 170회 달성, 소비자 설문조사에서의 긍정적 피드백('공정 공개 필요성' 100% 긍정 응답, '참깨박 제공 필요성' 95.8% 공감), HACCP·FSSC22000·FDA·VEGAN 등 인증 취득 성과를 사내 전체와 투명하게 공유합니다. 이를 통해 직원들은 브랜드의 성장 과정에 직접 참여하고 있다는 주인의식을 갖게 되며, 조직 결속력과 성과 창출 동기가 강화됩니다</p>
+        <p>㈜그이름은 전 임직원이 '투명한 공정'과 '정직한 원료'라는 브랜드 철학을 공유하며, 제품 개발부터 생산·품질관리·마케팅·유통에 이르기까지 모든 과정에 이를 반영하는 통합적 브랜드경영 체계를 운영하고 있습니다.</p>
+        <div class="img-grid">
+          <div><div class="img-placeholder">전사 교육 현장 사진</div><div class="figure-caption">전사 교육</div></div>
+          <div><div class="img-placeholder">ESG 워크숍/사내 토론 사진</div><div class="figure-caption">ESG 인식 공유</div></div>
+          <div><div class="img-placeholder">성과 공유 게시판/사내 대시보드 캡처(개인정보 마스킹)</div><div class="figure-caption">성과 공유 문화</div></div>
+        </div>
+        <h4>제품 개발</h4>
+        <p>전통 누름 압착 방식을 고수하면서도, 로스팅 온도를 138℃·167℃·178℃로 세분화하여 요리별 맞춤형 참기름 3종 라인업을 구축하였습니다. 이는 단순한 풍미 차별화를 넘어, 글로벌 요리에 활용 가능한 플레이버 오일의 가능성을 열었습니다.</p>
+        <p>참기름 부산물인 참깨박을 '양심깨박'이라는 브랜드로 100% 재활용하여, 샐러드·죽·소스·쿠키 등 식품은 물론 반려동물 간식, 화분 비료까지 다방면에 제품화함으로써 폐기물 제로화와 자원 순환 모델을 제시하였습니다.</p>
+        <p>2025년에는 군부대 식재료 공급용 대량 포장 제품을 공급하며, 안정적인 대량 판매 채널을 확보하고 있습니다.</p>
+        <h4>품질 관리</h4>
+        <p>HACCP, FSSC22000, FDA, VEGAN 등 국제적으로 권위 있는 인증을 기반으로 글로벌 표준 수준의 위생·품질 관리 체계를 구축하였습니다.</p>
+        <p>세척· 로스팅· 착유 등 각 단계별 공정을 모니터링하고, 로트별 관능 평가를 실시하여 일관된 품질을 보장합니다. 특히 로스팅 공정은 온도 편차를 ±1℃ 이내로 관리하여 풍미의 균일성을 확보하였습니다.</p>
+        <div class="img-grid">
+          <div><div class="img-placeholder">로스팅 온도 제어 패널/모니터링 화면</div><div class="figure-caption">공정 모니터링</div></div>
+          <div><div class="img-placeholder">위생 점검 체크리스트/현장 점검 사진</div><div class="figure-caption">위생·품질 관리</div></div>
+        </div>
+        <h4>브랜드 아이덴티티(유 심볼 로고)</h4>
+        <p>'유(Only U)' 심볼은 Only You와 '양심의 유'를 동시에 상징하며, 고객 한 사람 한 사람에게 진심을 담는 브랜드 철학과 깨끗한 원료·정직한 제조 과정을 시각화합니다.</p>
+        <p>심볼의 유려한 곡선은 참깨·들깨가 자라는 자연의 형태를 형상화하여, 원료에서 소비자 식탁까지 이어지는 자연–사람–제품의 선순환을 표현합니다.</p>
+        <p>이 심볼은 제품 라벨, 패키지, 온라인 채널, 전시 부스 등 전 유통 접점에 일관되게 적용되어 국내외 시장에서 통일된 브랜드 경험을 제공합니다.</p>
+        <h4>마케팅·홍보</h4>
+        <p>2017년 첫 홈쇼핑 방송 이후 누적 방송 횟수는 170회를 돌파하며, 전통 참기름의 홈쇼핑 진입 불가론을 넘어선 대표 사례로 평가받고 있습니다.</p>
+        <p>신라호텔·롯데호텔 등 특급 호텔과 미슐랭 가이드 레스토랑에 납품되며, 프리미엄 식문화 채널에서도 신뢰할 수 있는 브랜드로 자리매김하였습니다.</p>
+        <p>미국, 일본, 독일 등 해외 식품 박람회에 지속적으로 참가하여, 글로벌 바이어와 셰프를 대상으로 제품 시연 및 시식회를 운영하며 수출 판로를 확장하고 있습니다</p>
+        <h3>2-2. 브랜드 진단·평가 정기 실시</h3>
+        <p>㈜그이름은 브랜드의 지속적 성장을 위해 소비자 조사와 내부 평가를 정례화하여, 시장의 요구와 변화에 유연하게 대응하고 있습니다.</p>
+        <h4>소비자 설문조사</h4>
+        <p>박람회나 해외 행사 참여시 고객 설문을 통해 제품과 브랜드 철학에 대한 인식을 점검합니다.</p>
+        <p><strong>참깨박(양심깨박) 제공 필요성</strong>에 대한 <strong>공감률은 95.8%</strong>에 달해, 자원 재활용과 투명성 강화에 대한 소비자의 높은 지지를 확인하였습니다.</p>
+        <p>'제조 공정 공개'에 대해서는 응답자의 상당수가 긍정적으로 평가하여, 당사의 핵심 가치인 '투명한 공정'이 시장에서 확고히 수용되고 있음을 입증했습니다.</p>
+        <h4>내부 평가</h4>
+        <p>분기별로 브랜드 인지도 조사와 경쟁사 벤치마킹을 실시하여 시장 내 포지셔닝을 점검하고, 개선 과제를 도출합니다.</p>
+        <p>또한 연 1회 개최하는 브랜드 전략 재점검 회의에서는 제품 라인업·마케팅 활동·유통 전략 전반을 종합적으로 검토하여, 소비자 피드백과 시장 데이터를 반영한 실행 계획을 수립합니다</p>
+        <h3>2-3. 브랜드 보호 실태 및 관리체계</h3>
+        <p>㈜그이름은 브랜드의 독창성과 신뢰성을 장기적으로 유지하기 위해 지식재산권 관리, 국제 인증 확보, 상시 모니터링 체계를 통한 철저한 보호 전략을 운영하고 있습니다.</p>
+        <h4>지식재산권 관리</h4>
+        <p>당사는 ONLY유 및 유(유) 심볼 로고의 상표권과 디자인권을 확보하고, 해외 출원을 통해 글로벌 시장에서도 지식재산권을 보호하고 있습니다. 또한 '정준호양심기름'과 '양심깨박'에 관한 독창적 기술을 특허화하여, △생들기름 제조법(특허 제10-1557558호) △벤조피렌 저감 로스팅 기법(특허 제10-1980980호) 등 핵심 기술 자산을 보유하고 있습니다. 이를 통해 경쟁사와 명확히 차별화된 기술·브랜드 경쟁력을 확보하고 있습니다.</p>
+        <h4>국내외 인증을 통한 신뢰 확보</h4>
+        <p>HACCP, FSSC22000, FDA, VEGAN, HALAL, GD, 백년소공인 등 다수의 국내외 인증을 취득·갱신하며, 제품의 안전성과 품질을 국제 표준 수준으로 유지하고 있습니다. 이러한 인증 체계는 글로벌 수출 시장 진출을 위한 필수 기반일 뿐 아니라, 소비자에게 안심할 수 있는 브랜드 신뢰도를 제공합니다.</p>
+        <div class="img-grid">
+          <div><div class="img-placeholder">인증서 콜라주(주요 인증서 스캔본)</div><div class="figure-caption">국내외 인증서</div></div>
+          <div><div class="img-placeholder">인증 마크 아이콘 모음 그래픽</div><div class="figure-caption">인증 마크</div></div>
+        </div>
+        <h4>브랜드 모니터링 및 법적 대응</h4>
+        <p>국내외 온·오프라인 유통 채널에서 유사 상표·디자인의 불법 사용을 상시 모니터링하고 있으며, 위반 사례가 발견될 경우 즉각적인 법적 조치를 취하고 있습니다. 이를 통해 브랜드 자산의 무단 도용을 방지하고, 정품 브랜드 가치를 안정적으로 유지하고 있습니다.</p>
+        <div class="img-placeholder">유사 상표 모니터링 대시보드/리포트 캡처(민감 정보 마스킹)</div>
+        <div class="figure-caption">브랜드 모니터링 체계</div>
+        <h3>2-4. 브랜드경영 전담 부서 및 인력 현황</h3>
+        <p>㈜그이름은 브랜드의 철학과 정체성을 일관되게 유지하기 위해 브랜드 전담 인력을 배치하여 운영하고 있습니다.</p>
+        <h4>브랜드 전담 인력</h4>
+        <p>전담 인력 1명이 브랜드 기획·마케팅·홍보·유통 채널 운영·소비자 피드백 분석 등 브랜드 운영 전반을 단독으로 책임지고 있습니다. 이 인력은 단순한 기획 단계에 머무르지 않고, △제품 촬영 △콘텐츠 제작 △홈쇼핑 방송 기획 및 직접 출연 △국내외 전시회·박람회 참가 등 현장 실행까지 직접 수행함으로써 브랜드 메시지를 소비자에게 가장 진정성 있게 전달하고 있습니다.</p>
+        <h4>협업 체계</h4>
+        <p>브랜드 전담 인력은 품질관리·생산·영업 부서와 긴밀히 협력하여, 제품 품질과 브랜드 메시지의 일관성을 유지합니다. 또한 홈쇼핑·호텔·B2B 납품 등 주요 거래 채널별 요구사항을 신속히 공유하고, 소비자 피드백과 시장 반응을 전사에 전달함으로써 제품 개선·패키지 보완·마케팅 메시지 조정에 즉각 반영하고 있습니다.</p>
+        <p>이와 같은 소규모·고밀도 운영 구조는 자원은 제한적이지만, 브랜드의 핵심 가치인 '투명성과 신뢰'를 조직 전반에 일관되게 확산시키는 데 강점을 발휘하고 있습니다.</p>
+        <h3>2-5. 브랜드 관련 전문인력 신규채용</h3>
+        <p>최근 3년간 별도의 신규 채용은 없었으나, ㈜그이름은 제한된 인적 자원을 효율적으로 활용하기 위해 기존 인력의 역할 재배치와 전문 역량 강화 교육을 체계적으로 실시하였습니다. 이를 통해 인력 충원 없이도 브랜드 경쟁력을 강화하고, 급변하는 시장 환경에 능동적으로 대응할 수 있는 기반을 마련했습니다.</p>
+        <h4>온라인 채널 전문성 강화</h4>
+        <p>마케팅·홍보팀 내 전담 직원을 지정하여 SNS·라이브커머스 운영을 강화했습니다. 이를 통해 소비자와의 실시간 소통을 확대하고, 브랜드 메시지를 디지털 플랫폼에서도 일관되게 전달하고 있습니다.</p>
+        <h4>R&amp;D 역량 집중화</h4>
+        <p>R&amp;D팀 내에서 참깨박(양심깨박) 신제품 개발을 전담하는 인력을 배정하여, 부산물을 활용한 식품·반려동물·원예용 신제품 연구를 강화했습니다. 이를 통해 ESG 가치와 신시장 창출을 동시에 실현하고 있습니다.</p>
+        <h4>품질관리 고도화</h4>
+        <p>품질관리(QC)팀 전원이 로스팅·착유 공정의 표준화 교육을 이수하여, 로스팅 온도 편차를 ±1℃ 이내로 유지하는 등 세계적 수준의 품질 균일성을 확보했습니다</p>
+        <h3>2-6. 내·외부 브랜드 교육 실시</h3>
+        <p>㈜그이름은 브랜드 철학을 조직 내부와 외부 이해관계자에게 일관되게 확산하기 위해 내·외부 교육 및 체험 프로그램을 정례화하고 있습니다. 이를 통해 전 직원은 물론 협력 파트너와 소비자까지 브랜드 가치에 공감하고, 실제 현장에서 구현할 수 있는 기반을 마련하고 있습니다.</p>
+        <h4>내부 교육</h4>
+        <p>전 직원 대상 연 2회 이상 정기 교육을 실시하여, △브랜드 철학 △제품 공정 △품질 관리 기준을 심도 있게 공유합니다. 특히 HACCP·FSSC22000 등 국제 인증 기준을 반영한 교육을 통해 임직원 모두가 글로벌 수준의 품질 인식과 실행력을 갖추도록 하고 있습니다.</p>
+        <p>또한 부산물 재활용(양심깨박 100% 제품화), 무첨가·무화학 생산 등 ESG 관련 실천 사례를 공유하여, 직원 개개인이 단순 생산 인력을 넘어 지속가능한 식문화 확산의 주체로 성장하도록 지원하고 있습니다.</p>
+        <h4>외부 교육·체험</h4>
+        <p>요리연구가와 셰프를 대상으로 정기적인 제품 시연과 활용 교육을 진행하여, 참기름·들기름·양심깨박의 다양한 활용법을 제시합니다. 이를 통해 전문 조리 현장에서의 브랜드 활용도를 높이고, 레시피 개발과 공동 마케팅으로 이어지게 하고 있습니다.</p>
+        <p>또한 홈쇼핑·유통사 MD를 대상으로 브랜드 가치와 제품 차별성을 직접 설명하는 설명회를 운영하여, 거래 파트너가 소비자에게 동일한 메시지를 전달할 수 있도록 브랜드 경험의 일관성을 확보하고 있습니다.</p>
+        <h4>성과 공유</h4>
+        <p>홈쇼핑 누적 방송 170회 이상 달성, 소비자 후기, 신규 인증 취득 등 주요 성과는 전사에 투명하게 공유됩니다. 이를 통해 직원들은 브랜드 성과를 개인의 성취와 조직의 성장으로 동시에 체감하게 되며, 브랜드에 대한 자부심과 결속력이 강화됩니다.</p>
+        <h3>3. 브랜드경영 성과</h3>
+        <h3>3-1. 우수한 브랜드경영 성과</h3>
+        <p>㈜그이름은 전통성과 혁신을 결합한 브랜드 전략을 통해 매출 성장, 제품 차별화, 시장 내 입지 강화라는 세 가지 측면에서 뚜렷한 성과를 창출하였습니다.</p>
+        <h4>매출 성장</h4>
+        <p>홈쇼핑·B2B·온라인몰·프리미엄 외식 채널 등 멀티 유통망 확장을 통해 안정적인 매출 기반을 확보하였습니다.</p>
+        <p>특히, 홈쇼핑 누적 방송 횟수가 170회를 돌파하며, 전통 참기름이 홈쇼핑 시장에 성공적으로 안착한 대표적 사례로 자리매김하였습니다.</p>
+        <p>아울러 2025년 군부대 식재료 납품 계약을 신규 체결함으로써, 안정적인 대량 판매 채널을 확보하고 매출 구조의 지속 가능성을 한층 강화하였습니다.</p>
+        <div class="img-placeholder">매출·채널 성장 추이 그래프(연도별)</div>
+        <div class="figure-caption">성장 지표 시각화</div>
+        <h4>제품 차별화 성공</h4>
+        <p>로스팅 온도를 138℃·167℃·178℃로 세분화한 참기름 3종 라인업은 요리별·고객 취향별 선택권을 확대하여 제품 차별화를 실현하였습니다.</p>
+        <p>더불어 국내 최초로 <strong>'원재료 동봉형 참기름'</strong>을 선보여, 소비자가 세척·로스팅·착유 상태를 직접 확인할 수 있도록 함으로써 시장 내 독창적 입지를 확보하였습니다.</p>
+        <h4>시장 내 입지 강화</h4>
+        <p>정준호양심기름은 미슐랭 가이드 레스토랑, 신라호텔·롯데호텔 등 프리미엄 외식 채널에 납품되며, 고급 식문화 시장에서 브랜드 인지도를 공고히 하고 있습니다.</p>
+        <p>또한 셰프 및 바이어를 대상으로 한 정기 시연·시식회를 운영하여 제품 특성에 대한 이해도와 신뢰도를 높였으며, 그 결과 재구매율과 추천율이 모두 상승하는 성과를 거두었습니다.</p>
+        <p>이처럼 ㈜그이름은 전통 제조 방식을 기반으로 하면서도, 혁신적 차별성과 다각적 유통 전략을 결합하여 프리미엄 전통 식품 브랜드의 성공적 성장 모델을 제시하고 있습니다.</p>
+        <div class="img-grid">
+          <div><img src="img/목멱산방 미슐랭등재 소식.png" alt="미슐랭 레스토랑 관련 소식" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">미슐랭 레스토랑 관련 소식</div></div>
+          <div><img src="img/신라호텔 팩키지.png" alt="신라호텔 패키지" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">신라호텔 패키지</div></div>
+          <div><img src="img/홈쇼핑 촬영중.png" alt="홈쇼핑 촬영 현장" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">홈쇼핑 촬영 현장</div></div>
+        </div>
+        <div class="img-grid">
+          <div><img src="img/신라호텔 팩키지-1.png" alt="신라호텔 패키지 추가 컷" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">신라호텔 패키지(추가)</div></div>
+          <div><img src="img/홈쇼핑 촬영중-1.png" alt="홈쇼핑 촬영 현장 추가 컷" style="width:100%; height:auto; border:1px solid var(--line); border-radius:6px;" /><div class="figure-caption">홈쇼핑 촬영 현장(추가)</div></div>
+        </div>
+        <h3>3-2. 시장성·성장성·경쟁력</h3>
+        <h4>시장성</h4>
+        <p>㈜그이름은 전통 기름류 시장에서 프리미엄 세그먼트 확장을 주도하며, 로스팅 온도를 138℃·167℃·178℃로 세분화한 참기름 제품군을 통해 세밀화된 소비자 수요에 대응하고 있습니다.</p>
+        <p>유통망 또한 홈쇼핑·오프라인·B2B·해외 채널 등으로 다변화하여, 특정 시장에 편중되지 않는 멀티 채널 운영 구조를 확립하였습니다.</p>
+        <p>특히 소비자 설문에서 '원재료 동봉형 참기름'에 대한 긍정 응답률이 100%, 필요성 공감률이 <strong>95.8%</strong>로 나타나, 브랜드 핵심 가치인 투명성과 신뢰가 시장에서 확실히 입증되었습니다.</p>
+        <h4>성장성</h4>
+        <p>당사는 참깨박(양심깨박)을 기반으로 한 제품군을 식품·반려동물 보조식품·원예 비료 등으로 확장하여 신시장 개척과 부가가치 창출을 동시에 실현하고 있습니다.</p>
+        <p>또한 ESG·지속가능성을 결합한 차별화된 브랜드 스토리를 바탕으로 글로벌 시장 진출을 가속화하고 있으며, 2025년에는 군부대 식재료 공급 계약을 신규 체결하여 안정적인 대량 판매 채널을 확보하였습니다.</p>
+        <div class="img-placeholder">제품군 확장 로드맵(식품·반려동물·원예용)</div>
+        <div class="figure-caption">성장 로드맵</div>
+        <h4>경쟁력</h4>
+        <p>HACCP, FSSC22000, FDA, VEGAN 등 국내외 다수의 인증을 확보하며 국제적 공신력과 품질 안정성을 입증하고 있습니다.</p>
+        <p>특히 '투명한 공정'과 '실물 증명(원재료 동봉)'이라는 독보적 브랜드 가치는 경쟁사와의 차별성을 명확히 하며, 소비자가 직접 확인 가능한 신뢰 자산으로 기능합니다.</p>
+        <p>더불어 로스팅 온도 표준화를 ±1℃ 이내로 유지하고, 무첨가·무화학 생산 원칙을 고수하여 프리미엄 품질의 일관성을 지속적으로 보장하고 있습니다</p>
+        <h3>3-3. 지역·국가경제 발전 기여</h3>
+        <p>㈜그이름은 단순한 식품 제조기업을 넘어, 지역 경제 활성화와 국가 식문화 발전에 실질적으로 기여하고 있습니다.</p>
+        <h4>지역경제 활성화</h4>
+        <p>지역 내 생산·가공·유통 협력사와의 지속적 거래를 통해 안정적인 원료 수급망을 구축하고, 협력 기업과의 동반 성장을 도모하고 있습니다. 이를 통해 성남시와 경기권 농가 및 가공업체의 고용 유지와 소득 창출에 직접적으로 기여하고 있습니다.</p>
+        <div class="img-placeholder">지역 협력사 현장 사진(농가·가공업체 방문)</div>
+        <div class="figure-caption">지역경제 협력</div>
+        <h4>국내 식문화 고급화</h4>
+        <p>군부대 급식 납품 계약을 통해 안정적인 공공 식재료 공급망을 구축하는 한편, 신라호텔·롯데호텔 등 특급 호텔 및 미슐랭 가이드 레스토랑에 제품을 공급하여 국내 식문화의 고급화와 다양성 확대에 기여하고 있습니다.</p>
+        <div class="img-placeholder">특급 호텔·레스토랑 납품 및 셰프 협업 현장</div>
+        <div class="figure-caption">프리미엄 채널 현장</div>
+        <h4>신시장 창출 및 부가가치 확대</h4>
+        <p>참기름 착유 후 발생하는 참깨박을 단순 부산물이 아닌 <strong>신규 식재료(양심깨박)</strong>로 상용화하여, 샐러드·죽·쿠키 등 다양한 요리와 반려동물 보조식품, 화분 비료로 활용 가능한 신시장을 기대합니다. 이를 통해 부가가치 창출과 자원 순환형 식품 산업 모델을 동시에 제시하고 있습니다.</p>
+        <h3>3-4. 지역·국가에 대한 긍정적 영향력</h3>
+        <p>㈜그이름은 ESG 경영 실천과 건강한 식문화 확산을 통해, 지역 사회와 국가 전반에 긍정적인 파급 효과를 창출하고 있습니다.</p>
+        <h4>ESG 성과</h4>
+        <p>참기름 부산물인 참깨박을 100% 재활용하여, 연간 약 ○톤의 폐기물 감축 효과를 달성하고 있습니다. 이는 식품 제조 과정에서 발생하는 부산물을 완전 순환 구조로 전환한 국내 최초의 사례로 평가됩니다.</p>
+        <p>전 과정 무첨가·무화학 원칙을 준수함으로써, 생산 후 발생할 수 있는 폐수·폐기물 오염원을 최소화하고 친환경 제조 체계를 확립하였습니다.</p>
+        <p>고효율 세척 장비를 도입하여 물 사용량을 절감하고 세척수를 재활용함으로써, 자원 효율성을 높이고 탄소 저감에도 기여하고 있습니다.</p>
+        <div class="img-grid">
+          <div><div class="img-placeholder">세척수 재활용 설비/공정 사진</div><div class="figure-caption">자원 순환 설비</div></div>
+          <div><div class="img-placeholder">에너지 절감 장치/로스팅 효율화 사진</div><div class="figure-caption">에너지 절감</div></div>
+        </div>
+        <h4>건강한 식문화 확산</h4>
+        <p>홈쇼핑 방송, 식품 전시회, 온라인 콘텐츠를 통해 투명한 공정' 철학을 소비자에게 직접 전달하며, 소비자가 식품의 진정성과 안전성에 대해 학습할 수 있는 기회를 제공하고 있습니다.</p>
+        <p>참깨박의 단백질·식이섬유·불포화지방산 등 영양학적 가치를 알리는 캠페인을 전개하여, 식품 자원으로서의 새로운 가능성을 사회에 확산시키고 있습니다. 일부 연구에서는 참깨박이 인지 기능 개선 및 치매 예방 가능성과 같은 건강학적 효용성을 지니고 있음이 확인되고 있어, 관련 정보를 소비자와 적극 공유하고 있습니다.</p>
+        <p>국내 최초로 식품 분야 크라우드 펀딩 플랫폼(와디즈)을 통해 소비자 참여형 프로젝트를 성공적으로 수행하였으며, '양심 있는 식품이 일상이 되는 문화'를 주제로 한 이 캠페인은 식품 산업의 새로운 유통·소비 모델로 자리매김하였습니다</p>
+        <div class="img-grid">
+          <div><div class="img-placeholder">소비자 체험 행사/시식회 현장 사진</div><div class="figure-caption">체험형 마케팅</div></div>
+          <div><div class="img-placeholder">레시피·콘텐츠 썸네일 모음(영상/카드뉴스)</div><div class="figure-caption">콘텐츠 확산</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+
+
